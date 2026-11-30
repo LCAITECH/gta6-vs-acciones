@@ -1,58 +1,58 @@
 {
-  "updatedAtUtc": "2026-11-29T15:27:26.839497+00:00",
-  "updatedAtArt": "29/11/2026 12:27",
+  "updatedAtUtc": "2026-11-30T18:59:49.895424+00:00",
+  "updatedAtArt": "30/11/2026 15:59",
   "source": "DolarApi https://dolarapi.com",
   "sourceUrl": "https://dolarapi.com/docs/uso",
   "note": "Valores informativos. Cripto = cotización de referencia de DolarApi para USDT/USDC; tu exchange puede cobrar otro precio.",
   "rates": {
     "oficial": {
       "label": "Oficial (BNA)",
-      "compra": 1575,
-      "venta": 1625,
-      "updatedAtUtc": "2026-11-27T18:55:00+00:00",
-      "updatedAtArt": "27/11/2026 15:55"
+      "compra": 1580,
+      "venta": 1630,
+      "updatedAtUtc": "2026-11-30T15:00:00+00:00",
+      "updatedAtArt": "30/11/2026 12:00"
     },
     "blue": {
       "label": "Blue",
-      "compra": 1675,
-      "venta": 1695,
-      "updatedAtUtc": "2026-11-29T14:57:00+00:00",
-      "updatedAtArt": "29/11/2026 11:57"
+      "compra": 1660,
+      "venta": 1680,
+      "updatedAtUtc": "2026-11-30T17:56:00+00:00",
+      "updatedAtArt": "30/11/2026 14:56"
     },
     "bolsa": {
       "label": "MEP (bolsa)",
-      "compra": 1647.9,
-      "venta": 1661.9,
-      "updatedAtUtc": "2026-11-29T14:57:00+00:00",
-      "updatedAtArt": "29/11/2026 11:57"
+      "compra": 1652.8,
+      "venta": 1655.3,
+      "updatedAtUtc": "2026-11-30T17:56:00+00:00",
+      "updatedAtArt": "30/11/2026 14:56"
     },
     "contadoconliqui": {
       "label": "CCL",
-      "compra": 1748.3,
-      "venta": 1751.3,
-      "updatedAtUtc": "2026-11-29T14:57:00+00:00",
-      "updatedAtArt": "29/11/2026 11:57"
+      "compra": 1748.5,
+      "venta": 1749.1,
+      "updatedAtUtc": "2026-11-30T17:56:00+00:00",
+      "updatedAtArt": "30/11/2026 14:56"
     },
     "mayorista": {
       "label": "Mayorista",
-      "compra": 1596,
-      "venta": 1605,
-      "updatedAtUtc": "2026-11-26T15:10:00+00:00",
-      "updatedAtArt": "26/11/2026 12:10"
+      "compra": 1601,
+      "venta": 1610,
+      "updatedAtUtc": "2026-11-30T14:54:00+00:00",
+      "updatedAtArt": "30/11/2026 11:54"
     },
     "cripto": {
       "label": "Cripto (USDT/USDC)",
-      "compra": 1735.17,
-      "venta": 1741.29,
-      "updatedAtUtc": "2026-11-29T14:57:00+00:00",
-      "updatedAtArt": "29/11/2026 11:57"
+      "compra": 1741.35,
+      "venta": 1750.01,
+      "updatedAtUtc": "2026-11-30T17:56:00+00:00",
+      "updatedAtArt": "30/11/2026 14:56"
     },
     "tarjeta": {
       "label": "Tarjeta (oficial + 30%)",
-      "compra": 2047.5,
-      "venta": 2112.5,
-      "updatedAtUtc": "2026-11-27T18:55:00+00:00",
-      "updatedAtArt": "27/11/2026 15:55"
+      "compra": 2054,
+      "venta": 2119,
+      "updatedAtUtc": "2026-11-30T15:00:00+00:00",
+      "updatedAtArt": "30/11/2026 12:00"
     }
   }
 }
