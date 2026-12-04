@@ -3,12 +3,12 @@
   "name": "Take-Two Interactive Software, Inc.",
   "currency": "USD",
   "exchange": "NASDAQ",
-  "snapshotDate": "2026-12-03",
+  "snapshotDate": "2026-12-04",
   "snapshotTimezone": "America/Buenos_Aires",
   "lastCloseDate": "2026-12-03",
   "lastClose": 229.2,
   "firstDate": "2024-12-04",
-  "source": "Snapshot of daily official closes compiled 2026-12-03 from Yahoo Finance chart API, cross-checked against Nasdaq historical quotes when available. Bundled at build time / GitHub Actions. Not a live data feed and not for trading.",
+  "source": "Snapshot of daily official closes compiled 2026-12-04 from Yahoo Finance chart API, cross-checked against Nasdaq historical quotes when available. Bundled at build time / GitHub Actions. Not a live data feed and not for trading.",
   "sources": [
     {
       "name": "Yahoo Finance chart",
