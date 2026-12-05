@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2026-12-04T21:13:55.055036+00:00",
-  "updatedAtArt": "04/12/2026 18:13",
+  "updatedAtUtc": "2026-12-05T20:56:32.914388+00:00",
+  "updatedAtArt": "05/12/2026 17:56",
   "timezone": "America/Buenos_Aires",
   "sourceNote": "Precios de fichas públicas, mayormente Venex (listados enhancedClick y, en los casos indicados, meta product:price:amount de la ficha). Relevado el 18/11/2026 (hora Argentina). No es un tick en vivo: un script intenta refrescar cada ~6 horas. Si una tienda no responde, se conserva el último valor verificado con su fecha. No se usa Mercado Libre (su API pública no permite el rastreo sin OAuth).",
   "items": [
@@ -707,12 +707,12 @@
       "compareHow": "precio de lista",
       "store": "Cetrogar",
       "url": "https://www.cetrogar.com.ar/consola-playstation-ps5-digital-bundle-gt7---astrobot-825gb-el3034/p",
-      "fetchedAtArt": "04/12/2026 18:13",
+      "fetchedAtArt": "05/12/2026 17:56",
       "parse": "manual",
       "note": "También ARS 1.899.999 en Frávega el mismo día. Precio de lista, IVA incluido.",
       "ccy": "ARS",
       "status": "ok",
-      "fetchedAtUtc": "2026-12-04T21:13:55.055036+00:00"
+      "fetchedAtUtc": "2026-12-05T20:56:32.914388+00:00"
     },
     {
       "id": "con-ps5-standard",
@@ -757,21 +757,21 @@
       "label": "Xbox Series S 512 GB",
       "product": "Xbox Series S 512 GB",
       "brand": "MICROSOFT",
-      "price": 1642271,
-      "cashPrice": 1313817,
-      "comparePrice": 1313817,
+      "price": 1549318,
+      "cashPrice": 1239454,
+      "comparePrice": 1239454,
       "compareHow": "efectivo",
       "store": "Game Sense",
       "url": "https://gamesenseargentina.com/productos/consola-xbox-microsoft-series-s-de-512gb-digital-color-blanco/",
-      "fetchedAtArt": "04/12/2026 18:13",
+      "fetchedAtArt": "05/12/2026 17:56",
       "parse": "manual",
-      "note": "Lista ARS 1.642.271; efectivo −20% = ARS 1.313.817; transferencia −10% = ARS 1.478.044. El comparador usa el efectivo.",
+      "note": "Lista ARS 1.549.318; efectivo −20% = ARS 1.239.454; transferencia −10% = ARS 1.394.386. El comparador usa el efectivo.",
       "ccy": "ARS",
       "status": "ok",
-      "fetchedAtUtc": "2026-12-04T21:13:55.055036+00:00",
+      "fetchedAtUtc": "2026-12-05T20:56:32.914388+00:00",
       "cashDiscountPct": 20,
       "transferDiscountPct": 10,
-      "transferPrice": 1478044
+      "transferPrice": 1394386
     },
     {
       "id": "con-xbox-x",
@@ -780,21 +780,21 @@
       "label": "Xbox Series X 1 TB",
       "product": "Xbox Series X 1 TB",
       "brand": "MICROSOFT",
-      "price": 2976134,
-      "cashPrice": 2380907,
-      "comparePrice": 2380907,
+      "price": 2810000,
+      "cashPrice": 2248000,
+      "comparePrice": 2248000,
       "compareHow": "efectivo",
       "store": "Game Sense",
       "url": "https://gamesenseargentina.com/productos/xbox-series-x-standard-1tb/",
-      "fetchedAtArt": "04/12/2026 18:13",
+      "fetchedAtArt": "05/12/2026 17:56",
       "parse": "manual",
-      "note": "Lista ARS 2.976.134; efectivo −20% = ARS 2.380.907; transferencia −10% = ARS 2.678.521. El comparador usa el efectivo.",
+      "note": "Lista ARS 2.810.000; efectivo −20% = ARS 2.248.000; transferencia −10% = ARS 2.529.000. El comparador usa el efectivo.",
       "ccy": "ARS",
       "status": "ok",
-      "fetchedAtUtc": "2026-12-04T21:13:55.055036+00:00",
+      "fetchedAtUtc": "2026-12-05T20:56:32.914388+00:00",
       "cashDiscountPct": 20,
       "transferDiscountPct": 10,
-      "transferPrice": 2678521
+      "transferPrice": 2529000
     }
   ],
   "presets": [
